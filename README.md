@@ -1,0 +1,2 @@
+# AttendanceManagementApp
+freeeのインターンシップで勤怠管理アプリを作成しました。
